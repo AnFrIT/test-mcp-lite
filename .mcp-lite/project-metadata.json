@@ -1,0 +1,17 @@
+{
+  "version": "3.0.0",
+  "created_at": "2025-08-10T00:00:00Z",
+  "project_name": "test-mcp-lite",
+  "status": "initialized",
+  "mcp_lite_version": "3.0.0",
+  "phases_completed": [],
+  "last_modified": "2025-08-10T00:00:00Z",
+  "project_type": null,
+  "tech_stack": null,
+  "agent_count": 1,
+  "description": "MCP-LITE V3.0 Project",
+  "repository": {
+    "initialized": true,
+    "initial_commit": "pending"
+  }
+}

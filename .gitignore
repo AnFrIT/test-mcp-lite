@@ -1,0 +1,149 @@
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+*.bak
+*.old
+
+# Cache directories
+__pycache__/
+node_modules/.cache/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+.Spotlight-V100
+.Trashes
+._*
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vs/
+*.iml
+.project
+.classpath
+.settings/
+
+# Sensitive data
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.crt
+*.cert
+secrets/
+credentials/
+config/local/
+
+# Build outputs
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.egg-info/
+*.whl
+
+# Dependencies
+node_modules/
+venv/
+env/
+ENV/
+.venv/
+vendor/
+
+# MCP-LITE specific
+.mcp-lite/**/*.tmp
+.mcp-lite/**/*.log
+.mcp-lite/**/*.cache
+.mcp-lite/**/temp/
+.mcp-lite/**/draft/
+
+# Testing
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+.hypothesis/
+.pytest_cache/
+test-results/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.sql.backup
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Editor backups
+*~
+\#*\#
+.emacs.desktop
+.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# MacOS
+.AppleDouble
+.LSOverride
+Icon
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
